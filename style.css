@@ -1,0 +1,123 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+background: linear-gradient(120deg, #ff0080, #7928ca, #00c6ff);
+color: white;
+min-height: 100vh;
+}
+
+
+nav {
+display: flex;
+justify-content: space-between;
+padding: 20px 60px;
+background: rgba(0,0,0,0.3);
+backdrop-filter: blur(10px);
+}
+
+
+nav h2 {
+font-weight: 700;
+}
+
+
+nav ul {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+
+nav ul li a {
+text-decoration: none;
+color: white;
+font-weight: 500;
+transition: 0.3s;
+}
+
+nav ul li a:hover {
+color: #ffd700;
+}
+
+/* 🔵 CIRCULAR PROFILE IMAGE (HOME) */
+.profile-img {
+width: 180px;
+height: 180px;
+border-radius: 50%;
+object-fit: cover;
+border: 5px solid #ffd700;
+margin-bottom: 25px;
+}
+
+
+/* 🔵 CIRCULAR ABOUT IMAGE */
+.about-img {
+width: 220px;
+height: 220px;
+border-radius: 50%;
+object-fit: cover;
+border: 5px solid #00e5ff;
+}
+
+
+.about-flex {
+display: flex;
+gap: 40px;
+align-items: center;
+flex-wrap: wrap;
+}
+
+
+h1 {
+font-size: 48px;
+margin-bottom: 20px;
+}
+
+
+p {
+font-size: 18px;
+line-height: 1.6;
+}
+
+.card {
+background: rgba(255,255,255,0.15);
+padding: 25px;
+border-radius: 20px;
+margin: 20px 0;
+transition: 0.3s;
+}
+
+
+.card:hover {
+transform: translateY(-10px) scale(1.02);
+background: rgba(255,255,255,0.25);
+}
+
+
+.btn {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 30px;
+background: #ffd700;
+color: black;
+border-radius: 30px;
+text-decoration: none;
+font-weight: 600;
+transition: 0.3s;
+}
+
+
+.btn:hover {
+background: white;
+}
+
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
